@@ -19,7 +19,8 @@ It demonstrates a clean, responsive, and modern user interface for a restaurant/
 
 ## 🖼️ Preview  
 
-width="504" height="851" alt="image" src="https://github.com/user-attachments/assets/31cb6397-68cd-4abc-9365-cfc6056730af"
+<img width="504" height="851" alt="image" src="https://github.com/user-attachments/assets/9a4609e5-8a2c-4813-a034-65bf58fdf488" />
+
 
 
 ---
