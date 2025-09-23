@@ -19,11 +19,11 @@ It demonstrates a clean, responsive, and modern user interface for a restaurant/
 
 ## 🖼️ Preview  
 
-- <img width="504" height="851" alt="image" src="https://github.com/user-attachments/assets/9a4609e5-8a2c-4813-a034-65bf58fdf488" />
+<img width="504" height="851" alt="image" src="https://github.com/user-attachments/assets/9a4609e5-8a2c-4813-a034-65bf58fdf488" />
 
-- <img width="1897" height="905" alt="image" src="https://github.com/user-attachments/assets/cc04c7b5-5a7c-473b-8054-a257faa2dbc5" />
+<img width="1897" height="905" alt="image" src="https://github.com/user-attachments/assets/cc04c7b5-5a7c-473b-8054-a257faa2dbc5" />
 
-- <img width="1895" height="898" alt="image" src="https://github.com/user-attachments/assets/526b9d41-ef68-485f-880d-6d5a46757df6" />
+<img width="1895" height="898" alt="image" src="https://github.com/user-attachments/assets/526b9d41-ef68-485f-880d-6d5a46757df6" />
 
 
 ---
@@ -49,44 +49,41 @@ Zomato-Clone/
 
 Follow these steps to run the project locally:
 
-- 1. Clone this repository  
+- Clone this repository  
    ```bash
    git clone https://github.com/Sujata005/zomato-clone.git
-- 2. Navigate into the project folder
-    ```cd zomato-clone
+- Navigate into the project folder
+    ```cd zomato-clone````
     
-- 3. Open index.html in your browser
+- Open index.html in your browser
      
 ---
 
 ## 🎨 UI Highlights
 
-- **Navbar**
-Contains the Zomato brand name, search bar, and navigation buttons.
+- 🍴**Navbar** - Contains the Zomato brand name, search bar, and navigation buttons.
 
-Category Section
-Three circular icons for Dining, Delivery, and Nightlife with labels.
+- **Category Section** - Three circular icons for Dining, Delivery, and Nightlife with labels.
 
-Promotional Banner Section
-Attractive background and text overlay for offers.
+- **Promotional Banner Section** - Attractive background and text overlay for offers.
 
-Restaurant Cards
+- **Restaurant Cards**
 
-Show restaurant images
+   - Show restaurant images
 
-Restaurant name, food type, and location
+   - Restaurant name, food type, and location
 
-Rating badge and discount tag
+   - ⭐Rating badge and discount tag
 
 📱 Future Improvements
 
-Add JavaScript for dynamic filtering/search.
+🔹Add JavaScript for dynamic filtering/search.
 
-Implement API integration for real-time restaurant data.
+🔹Implement API integration for real-time restaurant data.
 
-Make layout fully responsive for mobile devices.
+🔹Make layout fully responsive for mobile devices.
 
-Add Login/Signup functionality.
+🔹Add Login/Signup functionality.
 
 🙌 Contribution
 
@@ -103,7 +100,7 @@ Sujata Bijalwan
 💼 LinkedIn: (https://www.linkedin.com/in/sujata-bijalwan-7bab75229/)
 
 🐙 GitHub: [(https://github.com/Sujata005)](https://github.com/Sujata005)
-✨ A clean Zomato-inspired UI to explore and learn HTML & CSS!
+
 
 ---
 
