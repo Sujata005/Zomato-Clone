@@ -19,7 +19,8 @@ It demonstrates a clean, responsive, and modern user interface for a restaurant/
 
 ## 🖼️ Preview  
 
-![Zomato Clone UI Screenshot](https://via.placeholder.com/800x400.png?text=Zomato+Clone+Preview)  
+![Zomato Clone UI Screenshot](<img width="504" height="851" alt="image" src="https://github.com/user-attachments/assets/35cb58ef-c012-477b-a0f3-28f35eb41331" />
+)  
 *(Replace with an actual screenshot of your project once hosted)*  
 
 ---
