@@ -53,9 +53,9 @@ Follow these steps to run the project locally:
    ```bash
    git clone https://github.com/Sujata005/zomato-clone.git
 - Navigate into the project folder
-    ```cd zomato-clone````
+    ```cd zomato-clone```
     
-- Open index.html in your browser
+- Open ```index.html``` in your browser
      
 ---
 
@@ -74,6 +74,8 @@ Follow these steps to run the project locally:
    - Restaurant name, food type, and location
 
    - ⭐Rating badge and discount tag
+     
+---
 
 📱 Future Improvements
 
@@ -81,25 +83,31 @@ Follow these steps to run the project locally:
 
 🔹Implement API integration for real-time restaurant data.
 
-🔹Make layout fully responsive for mobile devices.
+🔹Make the layout fully responsive for mobile devices.
 
 🔹Add Login/Signup functionality.
+
+---
 
 🙌 Contribution
 
 Contributions are welcome! Feel free to fork this repository and submit a pull request with your improvements.
 
+---
+
 📜 License
 
 This project is created for educational purposes only and is not affiliated with Zomato.
+
+---
 
 👨‍💻 Author
 
 Sujata Bijalwan
 
-💼 LinkedIn: (https://www.linkedin.com/in/sujata-bijalwan-7bab75229/)
+- 💼 LinkedIn: (https://www.linkedin.com/in/sujata-bijalwan-7bab75229/)
 
-🐙 GitHub: [(https://github.com/Sujata005)](https://github.com/Sujata005)
+- 🐙 GitHub: [(https://github.com/Sujata005)](https://github.com/Sujata005)
 
 
 ---
