@@ -54,6 +54,7 @@ Follow these steps to run the project locally:
    git clone https://github.com/Sujata005/zomato-clone.git
 2. Navigate into the project folder
     ```cd zomato-clone
+    
 3. Open index.html in your browser
 
 🎨 UI Highlights
@@ -95,16 +96,12 @@ This project is created for educational purposes only and is not affiliated with
 
 👨‍💻 Author
 
-Your Name
+Sujata Bijalwan
 
-🌐 Portfolio: your-portfolio-link
+💼 LinkedIn: (https://www.linkedin.com/in/sujata-bijalwan-7bab75229/)
 
-💼 LinkedIn: your-linkedin-profile
-
-🐙 GitHub: your-github-profile
-
+🐙 GitHub: [(https://github.com/Sujata005)](https://github.com/Sujata005)
 ✨ A clean Zomato-inspired UI to explore and learn HTML & CSS!
 
 ---
 
-Would you like me to also make a **GitHub-ready version** (with badges like `![HTML5](https://img.shields.io/badge/HTML5-orange)` and `![CSS3](https://img.shields.io/badge/CSS3-blue)`), so it looks more professional on your repo?
