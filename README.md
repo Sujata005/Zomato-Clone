@@ -36,13 +36,13 @@ It demonstrates a clean, responsive, and modern user interface for a restaurant/
 ---
 
 ## 📂 Project Structure  
-
+```
 Zomato-Clone/
 │── index.html # Main HTML file
 │── style.css # Stylesheet (linked in HTML)
 │── assets/ # Images and icons
 │── README.md # Documentation (this file)
-
+````
 ---
 
 ## 🚀 Getting Started  
