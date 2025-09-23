@@ -19,11 +19,11 @@ It demonstrates a clean, responsive, and modern user interface for a restaurant/
 
 ## 🖼️ Preview  
 
-<img width="504" height="851" alt="image" src="https://github.com/user-attachments/assets/9a4609e5-8a2c-4813-a034-65bf58fdf488" />
+- <img width="504" height="851" alt="image" src="https://github.com/user-attachments/assets/9a4609e5-8a2c-4813-a034-65bf58fdf488" />
 
-<img width="1897" height="905" alt="image" src="https://github.com/user-attachments/assets/cc04c7b5-5a7c-473b-8054-a257faa2dbc5" />
+- <img width="1897" height="905" alt="image" src="https://github.com/user-attachments/assets/cc04c7b5-5a7c-473b-8054-a257faa2dbc5" />
 
-<img width="1895" height="898" alt="image" src="https://github.com/user-attachments/assets/526b9d41-ef68-485f-880d-6d5a46757df6" />
+- <img width="1895" height="898" alt="image" src="https://github.com/user-attachments/assets/526b9d41-ef68-485f-880d-6d5a46757df6" />
 
 
 ---
@@ -49,17 +49,19 @@ Zomato-Clone/
 
 Follow these steps to run the project locally:
 
-1. Clone this repository  
+- 1. Clone this repository  
    ```bash
    git clone https://github.com/Sujata005/zomato-clone.git
-2. Navigate into the project folder
+- 2. Navigate into the project folder
     ```cd zomato-clone
     
-3. Open index.html in your browser
+- 3. Open index.html in your browser
+     
+---
 
-🎨 UI Highlights
+## 🎨 UI Highlights
 
-Navbar
+- **Navbar**
 Contains the Zomato brand name, search bar, and navigation buttons.
 
 Category Section
