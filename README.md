@@ -1,5 +1,8 @@
 # 🍽️ Zomato Clone – Restaurant & Food Discovery UI  
-
+![HTML5](https://img.shields.io/badge/HTML5-orange?logo=html5&logoColor=white)  
+![CSS3](https://img.shields.io/badge/CSS3-blue?logo=css3&logoColor=white)  
+![Status](https://img.shields.io/badge/Status-In%20Progress-yellow)  
+![Made with Love](https://img.shields.io/badge/Made%20with-❤️-red)  
 This project is a **Zomato-inspired clone** built with **HTML and CSS**.  
 It demonstrates a clean, responsive, and modern user interface for a restaurant/food discovery platform.  
 
@@ -63,11 +66,11 @@ Follow these steps to run the project locally:
 
 - 🍴**Navbar** - Contains the Zomato brand name, search bar, and navigation buttons.
 
-- **Category Section** - Three circular icons for Dining, Delivery, and Nightlife with labels.
+- 🍕**Category Section** - Three circular icons for Dining, Delivery, and Nightlife with labels.
 
-- **Promotional Banner Section** - Attractive background and text overlay for offers.
+- 🏙️**Promotional Banner Section** - Attractive background and text overlay for offers.
 
-- **Restaurant Cards**
+- 🏡**Restaurant Cards**
 
    - Show restaurant images
 
