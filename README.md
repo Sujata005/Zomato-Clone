@@ -1,0 +1,106 @@
+# 🍽️ Zomato Clone – Restaurant & Food Discovery UI  
+
+This project is a **Zomato-inspired clone** built with **HTML and CSS**.  
+It demonstrates a clean, responsive, and modern user interface for a restaurant/food discovery platform.  
+
+---
+
+## 📌 Features  
+
+- ✅ **Sticky Navigation Bar** – Easy access to navigation while scrolling.  
+- ✅ **Search Bar** – Simple search input for restaurants, food, or places.  
+- ✅ **Category Section** – Dining, Delivery, Nightlife options with icons.  
+- ✅ **Promotional Section** – Highlighted offers with banners.  
+- ✅ **Restaurant Cards** – Interactive cards with restaurant image, name, rating, location, and discounts.  
+- ✅ **Hover Effects** – Cards and buttons highlight on hover for better UX.  
+- ✅ **Responsive Layout (basic)** – Works across different screen sizes.  
+
+---
+
+## 🖼️ Preview  
+
+![Zomato Clone UI Screenshot](https://via.placeholder.com/800x400.png?text=Zomato+Clone+Preview)  
+*(Replace with an actual screenshot of your project once hosted)*  
+
+---
+
+## 🛠️ Tech Stack  
+
+- **HTML5** – Structure of the website  
+- **CSS3** – Styling, positioning, hover effects, responsiveness  
+
+---
+
+## 📂 Project Structure  
+
+Zomato-Clone/
+│── index.html # Main HTML file
+│── style.css # Stylesheet (linked in HTML)
+│── assets/ # Images and icons
+│── README.md # Documentation (this file)
+
+---
+
+## 🚀 Getting Started  
+
+Follow these steps to run the project locally:
+
+1. Clone this repository  
+   ```bash
+   git clone https://github.com/your-username/zomato-clone.git
+2. Navigate into the project folder
+    ```cd zomato-clone
+3. Open index.html in your browser
+
+🎨 UI Highlights
+
+Navbar
+Contains the Zomato brand name, search bar, and navigation buttons.
+
+Category Section
+Three circular icons for Dining, Delivery, and Nightlife with labels.
+
+Promotional Banner Section
+Attractive background and text overlay for offers.
+
+Restaurant Cards
+
+Show restaurant images
+
+Restaurant name, food type, and location
+
+Rating badge and discount tag
+
+📱 Future Improvements
+
+Add JavaScript for dynamic filtering/search.
+
+Implement API integration for real-time restaurant data.
+
+Make layout fully responsive for mobile devices.
+
+Add Login/Signup functionality.
+
+🙌 Contribution
+
+Contributions are welcome! Feel free to fork this repository and submit a pull request with your improvements.
+
+📜 License
+
+This project is created for educational purposes only and is not affiliated with Zomato.
+
+👨‍💻 Author
+
+Your Name
+
+🌐 Portfolio: your-portfolio-link
+
+💼 LinkedIn: your-linkedin-profile
+
+🐙 GitHub: your-github-profile
+
+✨ A clean Zomato-inspired UI to explore and learn HTML & CSS!
+
+---
+
+Would you like me to also make a **GitHub-ready version** (with badges like `![HTML5](https://img.shields.io/badge/HTML5-orange)` and `![CSS3](https://img.shields.io/badge/CSS3-blue)`), so it looks more professional on your repo?

@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zomato Clone</title>
+  <link rel="stylesheet" href="zomato.css">
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="nav-container">
+      <div class="brand">Zomato</div>
+
+      <div class="search">
+        <form>
+          <input type="text" class="searching" placeholder="Search for Restaurants, Cuisine or Dish">
+        </form>
+      </div>
+
+      <div class="auth-buttons">
+        <button class="btn">Log In</button>
+        <button class="btn">Sign Up</button>
+      </div>
+    </div>
+
+    <!-- Navigation options -->
+    <nav class="menu">
+      <div class="menu-item">
+        <img src="./assets/dining.jpg" alt="Dining" class="circle-img">
+        <p>Dining Out</p>
+      </div>
+      <div class="menu-item">
+        <img src="./assets/delivery.png" alt="Delivery" class="circle-img">
+        <p>Delivery</p>
+      </div>
+      <div class="menu-item">
+        <img src="./assets/nightlife.jpg" alt="Nightlife" class="circle-img">
+        <p>Nightlife</p>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Collections Section -->
+  <section class="collections">
+    <h2>Collections</h2>
+    <p>Explore curated lists of top restaurants, cafes, pubs, and bars in Mumbai, based on trends.</p>
+
+    <div class="collection-grid">
+      <div class="collection-card">
+        <img src="./assets/zomato1.avif" alt="Trending Spots">
+        <div class="overlay">
+          <p>Top Trending Spots</p>
+          <span>23 places</span>
+        </div>
+      </div>
+
+      <div class="collection-card">
+        <img src="./assets/zomato2.avif" alt="Newly Opened">
+        <div class="overlay">
+          <p>Newly Opened Places</p>
+          <span>33 places</span>
+        </div>
+      </div>
+
+      <div class="collection-card">
+        <img src="./assets/zomato3.avif" alt="Insta-worthy">
+        <div class="overlay">
+          <p>Best Insta-worthy Places</p>
+          <span>28 places</span>
+        </div>
+      </div>
+
+      <div class="collection-card">
+        <img src="./assets/zomato4.avif" alt="Rooftop">
+        <div class="overlay">
+          <p>Best Rooftop Places</p>
+          <span>32 places</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Restaurant Cards -->
+  <section class="cards">
+    <div class="card">
+      <div class="image">
+        <img src="./assets/zomato.jpg" alt="The Darzi Bar & Kitchen">
+        <span class="off">Flat 25% Off</span>
+      </div>
+      <div class="info">
+        <div class="top">
+          <p class="restaurant-name">The Darzi Bar & Kitchen</p>
+          <span class="rating">⭐ 4.2</span>
+        </div>
+        <div class="details">
+          <p>North Indian, Chinese</p>
+          <p class="price">₹2800 for two</p>
+        </div>
+        <div class="location">
+          <p>Middle Circle, CP</p>
+          <p class="distance">1.4 km</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Duplicate or dynamically generate more cards -->
+    <div class="card">
+      <div class="image">
+        <img src="./assets/zomato.jpg" alt="The Darzi Bar & Kitchen">
+        <span class="off">Flat 25% Off</span>
+      </div>
+      <div class="info">
+        <div class="top">
+          <p class="restaurant-name">Barbeque Nation</p>
+          <span class="rating">⭐ 4.5</span>
+        </div>
+        <div class="details">
+          <p>Buffet, Grill</p>
+          <p class="price">₹2200 for two</p>
+        </div>
+        <div class="location">
+          <p>Connaught Place</p>
+          <p class="distance">2.1 km</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
