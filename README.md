@@ -1,6 +1,6 @@
 # 🍽️ Zomato Clone – Restaurant & Food Discovery UI  
 
-![License](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)
+![License](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)  
 ![HTML5](https://img.shields.io/badge/HTML5-orange?logo=html5&logoColor=white)  
 ![CSS3](https://img.shields.io/badge/CSS3-blue?logo=css3&logoColor=white)  
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen)  
@@ -96,7 +96,7 @@ Follow these steps to run the project locally:
 
 🙌 Contribution
 
-Contributions are welcome! 
+Contributions are welcome!   
 Feel free to fork this repository and submit a pull request with your improvements.
 
 ---
