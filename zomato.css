@@ -1,24 +1,24 @@
-/* Reset */
+/* ---------------------------------------------------  Global Reset and Base Styles  --------------------------------------------------- */
 * {
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
+  box-sizing: border-box;   /* Ensures padding/border don’t affect width */
 }
 
 body {
-  font-family: 'Poppins', sans-serif;
-  background-color: #f5f5f5;
-  color: #333;
-  line-height: 1.5;
+  font-family: 'Poppins', sans-serif;   /* Clean, modern font */
+  background-color: #f5f5f5;   /* Light gray background */
+  color: #333;   /* Default text color */
+  line-height: 1.5;   /* Better readability */
 }
 
-/* Header */
+/* ---------------------------------------------------  Header & Navigation  --------------------------------------------------- */
 .header {
   background: #fff;
-  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
-  position: sticky;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);   /* Soft shadow */
+  position: sticky;   /* Stays visible on scroll */
   top: 0;
-  z-index: 1000;
+  z-index: 1000;   /* Keeps header above content */
 }
 
 .nav-container {
@@ -31,9 +31,11 @@ body {
 .brand {
   font-size: 28px;
   font-weight: 600;
-  color: #e23744;
+  color: #e23744;   /* Highlight color */
 }
 
+
+/* Search Bar */
 .searching {
   width: 350px;
   padding: 10px 12px;
@@ -42,6 +44,7 @@ body {
   outline: none;
 }
 
+/* Auth Buttons (Login/Signup) */
 .auth-buttons {
   display: flex;
   gap: 15px;
@@ -57,10 +60,10 @@ body {
   transition: color 0.3s ease;
 }
 .btn:hover {
-  color: #e23744;
+  color: #e23744;   /* Highlight on hover */
 }
 
-/* Menu */
+/* ---------------------------------------------------  Main Menu  --------------------------------------------------- */
 .menu {
   display: flex;
   justify-content: center;
@@ -79,18 +82,20 @@ body {
   color: #e23744;
 }
 
+/* Circular Category Images */
 .circle-img {
   height: 70px;
   width: 70px;
-  border-radius: 50%;
+  border-radius: 50%;     /* Makes it circular */
   margin-bottom: 8px;
   object-fit: cover;
 }
 
-/* Collections */
+
+/* ---------------------------------------------------  Collections Section  --------------------------------------------------- */
 .collections {
   padding: 40px 50px;
-  background: #edf9fe;
+  background: #edf9fe;    /* Light blue background */
 }
 
 .collections h2 {
@@ -104,12 +109,14 @@ body {
   color: #555;
 }
 
+/* Collection Grid Layout */
 .collection-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 20px;
 }
 
+/* Collection Cards */
 .collection-card {
   position: relative;
   border-radius: 15px;
@@ -123,8 +130,10 @@ body {
   transition: transform 0.3s ease;
 }
 .collection-card:hover img {
-  transform: scale(1.05);
+  transform: scale(1.05);    /* Zoom effect */
 }
+
+/* Overlay Text on Cards */
 .collection-card .overlay {
   position: absolute;
   bottom: 15px;
@@ -138,7 +147,7 @@ body {
   font-size: 14px;
 }
 
-/* Restaurant Cards */
+/* ---------------------------------------------------  Restaurant Cards Section  --------------------------------------------------- */
 .cards {
   display: flex;
   flex-wrap: wrap;
@@ -147,6 +156,7 @@ body {
   padding: 40px 20px;
 }
 
+/* Single Restaurant Card */
 .card {
   background: #fff;
   border-radius: 12px;
@@ -159,6 +169,7 @@ body {
   transform: scale(1.03);
 }
 
+/* Card Image */
 .image {
   position: relative;
 }
@@ -167,6 +178,8 @@ body {
   height: 200px;
   object-fit: cover;
 }
+
+/* Discount/Offer Tag */
 .off {
   position: absolute;
   bottom: 10px;
@@ -178,10 +191,12 @@ body {
   font-size: 13px;
 }
 
-/* Card info */
+/* ---------------------------------------------------  Card Information Section  --------------------------------------------------- */
 .info {
   padding: 15px;
 }
+
+/* Title & Rating Row */
 .top {
   display: flex;
   justify-content: space-between;
@@ -198,6 +213,8 @@ body {
   border-radius: 8px;
   font-size: 13px;
 }
+
+/* Restaurant Details */
 .details, .location {
   display: flex;
   justify-content: space-between;
@@ -209,7 +226,7 @@ body {
   font-weight: 500;
 }
 
-/* Responsive */
+/* ---------------------------------------------------  Responsive Design  --------------------------------------------------- */
 @media (max-width: 768px) {
   .nav-container {
     flex-direction: column;
@@ -222,3 +239,4 @@ body {
     gap: 20px;
   }
 }
+
