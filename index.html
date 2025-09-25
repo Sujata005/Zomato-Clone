@@ -1,33 +1,42 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
+   <!--
+    Project: Zomato Clone (Frontend UI)
+    Author: Sujata Bijalwan
+    Description:
+      This file structures the homepage of a Zomato-like clone.
+      It includes header navigation, curated restaurant collections,
+      and restaurant card listings.
+  -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Zomato Clone</title>
+    <!-- External CSS -->
   <link rel="stylesheet" href="zomato.css">
-  <!-- Google Font -->
+  <!-- Google Fonts: Poppins (weights 300, 500, 600) -->
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
-  <!-- Header -->
+<!-- =================================================  HEADER SECTION (Brand, Search, Authentication)  ================================================== -->
   <header class="header">
     <div class="nav-container">
+       <!-- Brand Logo -->
       <div class="brand">Zomato</div>
-
+      <!-- Search Bar -->
       <div class="search">
         <form>
           <input type="text" class="searching" placeholder="Search for Restaurants, Cuisine or Dish">
         </form>
       </div>
-
+      <!-- Authentication Buttons -->
       <div class="auth-buttons">
         <button class="btn">Log In</button>
         <button class="btn">Sign Up</button>
       </div>
     </div>
 
-    <!-- Navigation options -->
+    <!-- Navigation Menu: Dining, Delivery, Nightlife -->
     <nav class="menu">
       <div class="menu-item">
         <img src="./assets/dining.jpg" alt="Dining" class="circle-img">
@@ -44,12 +53,16 @@
     </nav>
   </header>
 
-  <!-- Collections Section -->
+  <!-- =================================================  COLLECTIONS SECTION
+       - Highlights curated lists of restaurants
+       - Shown in card/grid format with overlay text
+  ================================================== -->
   <section class="collections">
     <h2>Collections</h2>
     <p>Explore curated lists of top restaurants, cafes, pubs, and bars in Mumbai, based on trends.</p>
 
     <div class="collection-grid">
+      <!-- Collection Card 1 -->
       <div class="collection-card">
         <img src="./assets/zomato1.avif" alt="Trending Spots">
         <div class="overlay">
@@ -57,7 +70,7 @@
           <span>23 places</span>
         </div>
       </div>
-
+      <!-- Collection Card 2 -->
       <div class="collection-card">
         <img src="./assets/zomato2.avif" alt="Newly Opened">
         <div class="overlay">
@@ -65,7 +78,7 @@
           <span>33 places</span>
         </div>
       </div>
-
+      <!-- Collection Card 3 -->
       <div class="collection-card">
         <img src="./assets/zomato3.avif" alt="Insta-worthy">
         <div class="overlay">
@@ -73,7 +86,7 @@
           <span>28 places</span>
         </div>
       </div>
-
+      <!-- Collection Card 4 -->
       <div class="collection-card">
         <img src="./assets/zomato4.avif" alt="Rooftop">
         <div class="overlay">
@@ -84,22 +97,29 @@
     </div>
   </section>
 
-  <!-- Restaurant Cards -->
+    <!-- =================================================  RESTAURANT CARDS SECTION
+       - Displays restaurant details in card format
+       - Includes image, discount, name, rating, cuisine, average price, location, and distance
+  ================================================== -->
   <section class="cards">
+    <!-- Restaurant Card 1 -->
     <div class="card">
       <div class="image">
         <img src="./assets/zomato.jpg" alt="The Darzi Bar & Kitchen">
         <span class="off">Flat 25% Off</span>
       </div>
       <div class="info">
+        <!-- Name & Rating -->
         <div class="top">
           <p class="restaurant-name">The Darzi Bar & Kitchen</p>
           <span class="rating">⭐ 4.2</span>
         </div>
+        <!-- Cuisine & Price -->
         <div class="details">
           <p>North Indian, Chinese</p>
           <p class="price">₹2800 for two</p>
         </div>
+        <!-- Location & Distance -->
         <div class="location">
           <p>Middle Circle, CP</p>
           <p class="distance">1.4 km</p>
@@ -107,21 +127,24 @@
       </div>
     </div>
 
-    <!-- Duplicate or dynamically generate more cards -->
+     <!-- Restaurant Card 2 -->
     <div class="card">
       <div class="image">
-        <img src="./assets/zomato.jpg" alt="The Darzi Bar & Kitchen">
+        <img src="./assets/zomato.jpg" alt="Barbeque Nation">
         <span class="off">Flat 25% Off</span>
       </div>
       <div class="info">
+        <!-- Name & Rating -->
         <div class="top">
           <p class="restaurant-name">Barbeque Nation</p>
           <span class="rating">⭐ 4.5</span>
         </div>
+        <!-- Cuisine & Price -->
         <div class="details">
           <p>Buffet, Grill</p>
           <p class="price">₹2200 for two</p>
         </div>
+        <!-- Location & Distance -->
         <div class="location">
           <p>Connaught Place</p>
           <p class="distance">2.1 km</p>
@@ -131,3 +154,4 @@
   </section>
 </body>
 </html>
+
